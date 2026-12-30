@@ -1,0 +1,16 @@
+{
+  "name": "PosterForge",
+  "short_name": "Poster",
+  "description": "Design academic and event posters in A1, A2, A3, or custom sizes with self-built templates, then export a high-resolution PNG or a PDF. A structured header, sections, and chart placeholders keep your layout clean and consistent. Local-first: everything stays on your device, and the templates are self-built (no third-party poster template is reused). No servers, no accounts, no telemetry. Pro is a one-time $29.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#1e3a8a",
+  "orientation": "any",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-44.svg", "sizes": "44x44", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
