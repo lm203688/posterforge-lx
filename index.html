@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Design academic and event posters in A1, A2, A3, or custom sizes with self-built templates, then export a high-resolution PNG or a PDF. A structured header, sections, and chart placeholders keep your layout clean and consistent. Local-first: everything stays on your device, and the templates are self-built (no third-party poster template is reused). No servers, no accounts, no telemetry. Pro is a one-time $29." />
+  <title>PosterForge — Poster & academic poster builder, local-first</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.svg" />
+  <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+</head>
+<body data-theme="light">
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon-44.svg" alt="" width="28" height="28" />
+      <div>
+        <h1>PosterForge</h1>
+        <p class="tagline">Poster & academic poster builder, local-first</p>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </header>
+
+  <main id="module-mount"></main>
+
+  <footer>
+    <p class="muted">PosterForge — Poster & academic poster builder, local-first. All data stays on your device.</p>
+  </footer>
+
+  <script>window.PRODUCT_CONFIG = {
+  "name": "PosterForge",
+  "modules": [
+    "db",
+    "posterforge",
+    "pro"
+  ],
+  "primaryTab": "posterforge",
+  "modulesCfg": {
+    "db": {
+      "name": "posterforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "posters",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        },
+        {
+          "name": "templates",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "posterforge": {
+      "freeExportLimit": 2
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "posterforge",
+  "proPrice": "29",
+  "about": {
+    "name": "PosterForge",
+    "body": "<p>PosterForge is a local-first academic and event poster builder. You pick a self-built template, edit the header, sections, and colours, and export a high-resolution PNG or a PDF at the exact page size. All data stays on your device. No servers, no accounts, no telemetry.</p><h3>Templates</h3><p>All templates are self-built for PosterForge. We do not reuse or resell templates from Canva, PosterMyWall, Adobe, or any other tool.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier includes up to 2 poster exports per month with a small watermark, across all sizes and the core templates. Pro is a one-time payment that unlocks unlimited exports, no watermark, PDF export, and all academic template packs.</p>"
+  }
+};</script>
+  <script type="module" src="js/boot.js"></script>
+</body>
+</html>
