@@ -1,0 +1,122 @@
+{
+  "name": "PosterForge",
+  "shortName": "Poster",
+  "tagline": "Poster & academic poster builder, local-first",
+  "description": "Design academic and event posters in A1, A2, A3, or custom sizes with self-built templates, then export a high-resolution PNG or a PDF. A structured header, sections, and chart placeholders keep your layout clean and consistent. Local-first: everything stays on your device, and the templates are self-built (no third-party poster template is reused). No servers, no accounts, no telemetry. Pro is a one-time $29.",
+  "theme": "#1e3a8a",
+  "category": "Graphics & Design",
+  "price": 29,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "poster",
+  "free": {
+    "text": "Up to 2 poster exports per month, all sizes and the core self-built templates, with a small PosterForge watermark",
+    "aiLimit": "2 exports per month"
+  },
+  "pro": {
+    "text": "Unlimited exports, no watermark, PDF export, and all academic template packs",
+    "price": "$29 once"
+  },
+  "features": [
+    "Six self-built templates — academic conference, research poster, event, promo, minimal, and symposium — no third-party template is reused",
+    "A1, A2, A3, and custom poster sizes for large-format print and academic conference use",
+    "Structured header, text sections, and chart placeholders you can add, edit, reorder, and delete",
+    "High-resolution PNG export (free tier: up to 2 per month, with a small watermark)",
+    "PDF export at exact page size (Pro)",
+    "One-to-three column layouts with editable theme colours",
+    "Save projects to local storage and reload them any time",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Templates",
+      "value": "All six templates are self-built for PosterForge; no Canva, PosterMyWall, or Adobe template is reused or resold"
+    },
+    {
+      "label": "Sizes",
+      "value": "A1, A2, A3, and custom; export PNG or a PDF at the exact page size"
+    },
+    {
+      "label": "Payments",
+      "value": "Pro is a one-time payment through our payment provider (Paddle); the license key is verified by our license service (a Cloudflare Worker)"
+    },
+    {
+      "label": "Price",
+      "value": "$29 one-time (Pro); Free tier with up to 2 exports per month"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry; posters are rendered and exported on your device"
+    }
+  ],
+  "comparison": {
+    "title": "PosterForge vs subscription poster tools",
+    "headers": [
+      "PosterForge",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$29 once",
+        "$15+/month"
+      ],
+      [
+        "A1/A2/A3 exact sizes",
+        "Print sizes gated or per-download"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "What poster sizes does PosterForge support?",
+      "a": "A1 (594×841 mm), A2 (420×594 mm), A3 (297×420 mm), and a custom size. The export PDF matches the exact page size; the PNG export is high-resolution."
+    },
+    {
+      "q": "Where do the templates come from?",
+      "a": "All six templates are built by us for PosterForge. We do not reuse or resell templates from Canva, PosterMyWall, Adobe, or any other tool."
+    },
+    {
+      "q": "Where is my poster stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded to us, and the app works offline. Exported files are downloaded to your computer."
+    },
+    {
+      "q": "Can I edit the layout?",
+      "a": "Yes. You can change the title, subtitle, author, and affiliation, add or remove text and chart sections, reorder them, switch between one, two, or three columns, and change the primary and accent colours."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes — up to 2 poster exports per month with a small watermark, across all sizes and the core templates. Pro removes the limit and watermark and adds PDF export and all academic template packs."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$29 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + exact large-format sizes (A1/A2/A3) + fully on-device, with no monthly limits and no cloud account.",
+  "keywords": [
+    "poster maker",
+    "academic poster",
+    "conference poster",
+    "research poster",
+    "poster design",
+    "A1 poster",
+    "A2 poster",
+    "A3 poster",
+    "pdf poster",
+    "local",
+    "offline",
+    "privacy"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "PosterForge: academic & event posters, built locally, $29 once.",
+  "ai": "",
+  "crossLinks": []
+}
